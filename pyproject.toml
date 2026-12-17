@@ -1,0 +1,31 @@
+[project]
+name = "novaskill"
+version = "0.1.0"
+description = "Отчёт о своём отделе продаж NovaSkill и бот записи email"
+requires-python = ">=3.12"
+dependencies = [
+    "gspread>=6",
+    "google-auth>=2",
+    "python-telegram-bot>=21",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["novaskill*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

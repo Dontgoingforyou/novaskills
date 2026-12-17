@@ -1,0 +1,322 @@
+{
+  "decision": {
+    "title": "Переходить к своему отделу",
+    "on_shift_need": "6,9",
+    "on_shift_scheduled": "7",
+    "base_5_2": "10",
+    "reserve": "11",
+    "six_shifts": "8"
+  },
+  "months": [
+    {
+      "id": "june",
+      "label": "Июнь",
+      "warm": "92",
+      "hot": "9",
+      "hours": "25,1",
+      "on_shift": "3,6",
+      "bar_percent": "52%",
+      "hot_per_warm": "10,2",
+      "funnel": {
+        "warm": {
+          "dialog_rate": "64",
+          "dialog_count": "58,9",
+          "dialog_width": "64%",
+          "order_rate": "18",
+          "order_count": "16,6",
+          "order_width": "18%",
+          "paid_rate": "7",
+          "paid_count": "6,4",
+          "paid_width": "7%"
+        },
+        "hot": {
+          "dialog_rate": "82",
+          "dialog_count": "7,4",
+          "dialog_width": "82%",
+          "order_rate": "61",
+          "order_count": "5,5",
+          "order_width": "61%",
+          "paid_rate": "43",
+          "paid_count": "3,9",
+          "paid_width": "43%"
+        }
+      },
+      "loads": {
+        "4": {
+          "hours": "6,3",
+          "status": "баланс"
+        },
+        "5": {
+          "hours": "5",
+          "status": "резерв"
+        },
+        "6": {
+          "hours": "4,2",
+          "status": "резерв"
+        },
+        "7": {
+          "hours": "3,6",
+          "status": "резерв"
+        },
+        "8": {
+          "hours": "3,1",
+          "status": "резерв"
+        },
+        "9": {
+          "hours": "2,8",
+          "status": "резерв"
+        },
+        "10": {
+          "hours": "2,5",
+          "status": "резерв"
+        },
+        "11": {
+          "hours": "2,3",
+          "status": "резерв"
+        },
+        "12": {
+          "hours": "2,1",
+          "status": "резерв"
+        },
+        "13": {
+          "hours": "1,9",
+          "status": "резерв"
+        },
+        "14": {
+          "hours": "1,8",
+          "status": "резерв"
+        },
+        "15": {
+          "hours": "1,7",
+          "status": "резерв"
+        },
+        "16": {
+          "hours": "1,6",
+          "status": "резерв"
+        },
+        "9,2": {
+          "hours": "2,7",
+          "status": "резерв"
+        }
+      }
+    },
+    {
+      "id": "july",
+      "label": "Июль",
+      "warm": "127",
+      "hot": "14",
+      "hours": "34,6",
+      "on_shift": "4,9",
+      "bar_percent": "72%",
+      "hot_per_warm": "9,1",
+      "funnel": {
+        "warm": {
+          "dialog_rate": "64",
+          "dialog_count": "81,3",
+          "dialog_width": "64%",
+          "order_rate": "18",
+          "order_count": "22,9",
+          "order_width": "18%",
+          "paid_rate": "7",
+          "paid_count": "8,9",
+          "paid_width": "7%"
+        },
+        "hot": {
+          "dialog_rate": "82",
+          "dialog_count": "11,5",
+          "dialog_width": "82%",
+          "order_rate": "61",
+          "order_count": "8,5",
+          "order_width": "61%",
+          "paid_rate": "43",
+          "paid_count": "6",
+          "paid_width": "43%"
+        }
+      },
+      "loads": {
+        "4": {
+          "hours": "8,7",
+          "status": "дефицит"
+        },
+        "5": {
+          "hours": "6,9",
+          "status": "баланс"
+        },
+        "6": {
+          "hours": "5,8",
+          "status": "резерв"
+        },
+        "7": {
+          "hours": "4,9",
+          "status": "резерв"
+        },
+        "8": {
+          "hours": "4,3",
+          "status": "резерв"
+        },
+        "9": {
+          "hours": "3,8",
+          "status": "резерв"
+        },
+        "10": {
+          "hours": "3,5",
+          "status": "резерв"
+        },
+        "11": {
+          "hours": "3,1",
+          "status": "резерв"
+        },
+        "12": {
+          "hours": "2,9",
+          "status": "резерв"
+        },
+        "13": {
+          "hours": "2,7",
+          "status": "резерв"
+        },
+        "14": {
+          "hours": "2,5",
+          "status": "резерв"
+        },
+        "15": {
+          "hours": "2,3",
+          "status": "резерв"
+        },
+        "16": {
+          "hours": "2,2",
+          "status": "резерв"
+        },
+        "9,2": {
+          "hours": "3,8",
+          "status": "резерв"
+        }
+      }
+    },
+    {
+      "id": "august",
+      "label": "Август",
+      "warm": "176",
+      "hot": "18",
+      "hours": "48",
+      "on_shift": "6,9",
+      "bar_percent": "100%",
+      "hot_per_warm": "9,8",
+      "funnel": {
+        "warm": {
+          "dialog_rate": "64",
+          "dialog_count": "112,6",
+          "dialog_width": "64%",
+          "order_rate": "18",
+          "order_count": "31,7",
+          "order_width": "18%",
+          "paid_rate": "7",
+          "paid_count": "12,3",
+          "paid_width": "7%"
+        },
+        "hot": {
+          "dialog_rate": "82",
+          "dialog_count": "14,8",
+          "dialog_width": "82%",
+          "order_rate": "61",
+          "order_count": "11",
+          "order_width": "61%",
+          "paid_rate": "43",
+          "paid_count": "7,7",
+          "paid_width": "43%"
+        }
+      },
+      "loads": {
+        "4": {
+          "hours": "12",
+          "status": "дефицит"
+        },
+        "5": {
+          "hours": "9,6",
+          "status": "дефицит"
+        },
+        "6": {
+          "hours": "8",
+          "status": "дефицит"
+        },
+        "7": {
+          "hours": "6,9",
+          "status": "баланс"
+        },
+        "8": {
+          "hours": "6",
+          "status": "баланс"
+        },
+        "9": {
+          "hours": "5,3",
+          "status": "резерв"
+        },
+        "10": {
+          "hours": "4,8",
+          "status": "резерв"
+        },
+        "11": {
+          "hours": "4,4",
+          "status": "резерв"
+        },
+        "12": {
+          "hours": "4",
+          "status": "резерв"
+        },
+        "13": {
+          "hours": "3,7",
+          "status": "резерв"
+        },
+        "14": {
+          "hours": "3,4",
+          "status": "резерв"
+        },
+        "15": {
+          "hours": "3,2",
+          "status": "резерв"
+        },
+        "16": {
+          "hours": "3",
+          "status": "резерв"
+        },
+        "9,2": {
+          "hours": "5,2",
+          "status": "резерв"
+        }
+      }
+    }
+  ],
+  "default_month": "august",
+  "slider": {
+    "min": 4,
+    "max": 16,
+    "contractor": "9,2"
+  },
+  "evening": {
+    "share": "64",
+    "window": "18:30–22:30",
+    "days": "7",
+    "peak_days": "2"
+  },
+  "speed": {
+    "first_touch": "8 ч 40 мин",
+    "within_15_min": "6",
+    "within_3_hours": "34",
+    "automation": "65"
+  },
+  "contractor": {
+    "staff": "12",
+    "on_shift": "9,2",
+    "calls": "96",
+    "messages": "118",
+    "phone_minutes": "128",
+    "activity": "6,2"
+  },
+  "launch": {
+    "average_contacts": "420",
+    "average_on_shift": "16",
+    "peak_contacts": "690",
+    "peak_on_shift": "27",
+    "peak_hot": "86"
+  },
+  "recommendation": "Переходить к своему отделу стоит. Тёплый поток вырос с 92 до 176 контактов в день, горячие заявки удвоились с 9 до 18, и 64% контактов приходит с 18:30 до 22:30. У подрядчика 12 человек и 9,2 в смене: по часам это резерв, но медиана первого касания 8 ч 40 мин, за 15 минут отвечают 6%, а на 65% сообщений сначала отвечает только автоматика. Свой отдел закрывает вечер сменой из 7 человек при потребности 6,9: база на графике 5/2 — 10, с резервом на отпуска и болезни — 11. Пики запуска, около 16 человек на средний день и около 27 на пик 690, длятся 2 дня и закрываются временным усилением."
+}

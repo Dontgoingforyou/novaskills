@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NovaSkill — свой отдел продаж</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;560;700&family=Newsreader:opsz,wght@6..72,520;6..72,650&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <p id="fallback">Загрузка отчёта…</p>
+      <article id="report" hidden>
+        <header class="hero">
+          <p class="eyebrow">NovaSkill · июнь–август 2026</p>
+          <h1 id="decision-title"></h1>
+          <p class="hero-lead" id="decision-lead"></p>
+          <div class="figures">
+            <p>
+              <span class="figure" id="figure-shift"></span>
+              <span class="figure-label">в смене</span>
+            </p>
+            <p>
+              <span class="figure" id="figure-base"></span>
+              <span class="figure-label">база 5/2</span>
+            </p>
+            <p>
+              <span class="figure" id="figure-reserve"></span>
+              <span class="figure-label">с резервом</span>
+            </p>
+          </div>
+        </header>
+
+        <section class="card" aria-labelledby="flow-title">
+          <div class="card-head">
+            <h2 id="flow-title">Поток</h2>
+            <div class="switch" role="group" aria-label="Период">
+              <button type="button" data-month="june">Июнь</button>
+              <button type="button" data-month="july">Июль</button>
+              <button type="button" data-month="august">Август</button>
+            </div>
+          </div>
+          <div class="bars" id="bars"></div>
+          <dl class="metrics">
+            <div>
+              <dt>Тёплые в день</dt>
+              <dd id="metric-warm"></dd>
+            </div>
+            <div>
+              <dt>Горячие в день</dt>
+              <dd id="metric-hot"></dd>
+            </div>
+            <div>
+              <dt>Полезные часы</dt>
+              <dd id="metric-hours"></dd>
+            </div>
+            <div>
+              <dt>Нужно в смене</dt>
+              <dd id="metric-shift"></dd>
+            </div>
+            <div>
+              <dt>Тёплых на одну горячую</dt>
+              <dd id="metric-ratio"></dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="card" aria-labelledby="speed-title">
+          <h2 id="speed-title">Вечер и скорость</h2>
+          <p class="evening-line">
+            <strong id="evening-share"></strong> контактов приходят
+            <span id="evening-window"></span>. Отдел работает
+            <span id="evening-days"></span> дней в неделю.
+          </p>
+          <div class="day-track" aria-hidden="true">
+            <span class="day-peak"></span>
+          </div>
+          <p class="day-caption">сутки · пик 18:30–22:30</p>
+          <div class="speed">
+            <p>
+              <span class="figure figure-small" id="speed-touch"></span>
+              <span class="figure-label">медиана первого касания</span>
+            </p>
+            <p>
+              <span class="figure figure-small"><span id="speed-15"></span>%</span>
+              <span class="figure-label">ответ за 15 минут</span>
+            </p>
+            <p>
+              <span class="figure figure-small"><span id="speed-3h"></span>%</span>
+              <span class="figure-label">ответ за 3 рабочих часа</span>
+            </p>
+          </div>
+          <p class="note">
+            На <span id="speed-auto"></span>% входящих сначала отвечает только автоматика.
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="funnel-title">
+          <div class="card-head">
+            <h2 id="funnel-title">Воронка</h2>
+            <div class="switch" role="group" aria-label="Воронка">
+              <button type="button" data-lens="warm">Тёплые контакты</button>
+              <button type="button" data-lens="hot">Горячие заявки</button>
+            </div>
+          </div>
+          <ol class="funnel">
+            <li data-stage="dialog">
+              <div class="funnel-top">
+                <span>Начали диалог</span>
+                <span class="funnel-count"></span>
+              </div>
+              <div class="funnel-track"><span class="funnel-fill"></span></div>
+              <span class="funnel-rate"></span>
+            </li>
+            <li data-stage="order">
+              <div class="funnel-top">
+                <span>Заказ или деньги</span>
+                <span class="funnel-count"></span>
+              </div>
+              <div class="funnel-track"><span class="funnel-fill"></span></div>
+              <span class="funnel-rate"></span>
+            </li>
+            <li data-stage="paid">
+              <div class="funnel-top">
+                <span>Оплатили за 14 дней</span>
+                <span class="funnel-count"></span>
+              </div>
+              <div class="funnel-track"><span class="funnel-fill"></span></div>
+              <span class="funnel-rate"></span>
+            </li>
+          </ol>
+          <p class="note">Оплаты двух воронок стоят рядом и не складываются.</p>
+        </section>
+
+        <section class="card" aria-labelledby="load-title">
+          <h2 id="load-title">Смена и штат</h2>
+          <div class="load-controls">
+            <label class="slider" for="managers">
+              Менеджеров в смене
+              <strong id="manager-label"></strong>
+              <input id="managers" type="range" min="4" max="16" value="7" step="1" />
+            </label>
+            <button type="button" id="contractor-shift">9,2, как у подрядчика</button>
+          </div>
+          <p class="load-result">
+            <span class="figure figure-small" id="load-hours"></span>
+            <span class="figure-label">часов на человека</span>
+            <span class="status" id="load-status"></span>
+          </p>
+          <dl class="metrics">
+            <div>
+              <dt>6 смен в неделю</dt>
+              <dd id="staff-six"></dd>
+            </div>
+            <div>
+              <dt>База 5/2</dt>
+              <dd id="staff-base"></dd>
+            </div>
+            <div>
+              <dt>Резерв на отпуска и болезни</dt>
+              <dd id="staff-reserve"></dd>
+            </div>
+          </dl>
+          <p class="note" id="launch-note"></p>
+          <div class="table-scroll">
+            <table>
+              <caption>Сейчас у подрядчика</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">В штате</th>
+                  <td id="contractor-staff"></td>
+                </tr>
+                <tr>
+                  <th scope="row">В смене</th>
+                  <td id="contractor-shift-value"></td>
+                </tr>
+                <tr>
+                  <th scope="row">Попыток звонка</th>
+                  <td id="contractor-calls"></td>
+                </tr>
+                <tr>
+                  <th scope="row">Сообщений</th>
+                  <td id="contractor-messages"></td>
+                </tr>
+                <tr>
+                  <th scope="row">Телефон, минут</th>
+                  <td id="contractor-phone"></td>
+                </tr>
+                <tr>
+                  <th scope="row">Активность, часов</th>
+                  <td id="contractor-activity"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card card-action">
+          <h2>Решение</h2>
+          <p class="note">Короткий вывод для коммерческого директора.</p>
+          <button type="button" class="primary" id="show-advice">Показать рекомендацию</button>
+        </section>
+        <p class="footnote">Цифры условные. Внешние бенчмарки не используются.</p>
+      </article>
+    </main>
+
+    <dialog id="advice" aria-labelledby="advice-title">
+      <h2 id="advice-title">Рекомендация</h2>
+      <p id="advice-text"></p>
+      <button type="button" class="primary" id="close-advice">Закрыть</button>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
